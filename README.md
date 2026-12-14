@@ -15,10 +15,8 @@ Shows live download and upload speeds in text directly in your macOS menu bar:
 
 ## One-line Install
 
-After pushing this repository to GitHub (replace `USER/networkmeter` with your GitHub `owner/repo`):
-
 ```bash
-curl -fsSL https://raw.githubusercontent.com/USER/networkmeter/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ahmadsoran/networkmeter-macos/main/install.sh | bash
 ```
 
 Or if using a custom fork/repo:
@@ -32,8 +30,8 @@ curl -fsSL https://raw.githubusercontent.com/<owner>/<repo>/main/install.sh | NE
 ### Local Install
 
 ```bash
-git clone https://github.com/USER/networkmeter.git
-cd networkmeter
+git clone https://github.com/ahmadsoran/networkmeter-macos.git
+cd networkmeter-macos
 ./install.sh
 ```
 
@@ -46,7 +44,7 @@ cd networkmeter
 Or via `curl`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/USER/networkmeter/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ahmadsoran/networkmeter-macos/main/uninstall.sh | bash
 ```
 
 ## Requirements

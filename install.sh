@@ -3,7 +3,7 @@ set -euo pipefail
 
 APP_NAME="NetworkMeter"
 BUNDLE_ID="com.networkmeter.app"
-REPO="${NETWORKMETER_REPO:-USER/networkmeter}"
+REPO="${NETWORKMETER_REPO:-ahmadsoran/networkmeter-macos}"
 REF="${NETWORKMETER_REF:-main}"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then
